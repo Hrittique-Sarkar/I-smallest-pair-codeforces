@@ -7,12 +7,12 @@ int main(){
 int i,j,T,temp,ax;
 long long N;
 cin>>T;
-cin>>N;
 
 long long A[N];
 
 while(T--){
-
+cin>>N;
+    long long A[N];
 for(i=1;i<=N;i++){
     cin>>A[i];
 
